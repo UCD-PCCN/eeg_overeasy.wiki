@@ -1,0 +1,4 @@
+EEG Power Analyses Tool
+This is the plan for EEG power analyses tool. The goal of this class is to be able to conduct efficent power analyses and boot-strapping on small amount of preliminary EEG pilot data that can then tell the user how many subjects or trials per subject they will need to collect, if they want some specified level of power, assuming that the inherent noise in the data stays the same. Alternatively, it can tell them what power they will have, given n subject or n trials per subject, again if the noise in the data stays the same.
+
+The class should be able to take a directory in as an argument and find all of the eeg files specified by the user. It will organize this data into a main dataframe containing everything that needs to be acted on. Methods for visualiztion are primarily restricted to EEG components and boot straping analyses, but may included scalp potentials later.
